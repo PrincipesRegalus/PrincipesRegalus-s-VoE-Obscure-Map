@@ -17,8 +17,8 @@ third-party rights, and the requested attribution format.
 This is a noncommercial license. It permits sharing and adaptation of covered
 material with attribution, but it does not license material owned by ArenaNet,
 NCSOFT, or another third party. In particular, the current license does not
-cover `Data/*.png`, so it is not by itself permission to redistribute the
-complete packaged `.taco` file.
+cover `Data/MM.png`, `Data/OCL.png`, `Data/OCM.png`, or `Data/OCS.png`, so it is
+not by itself permission to redistribute the complete packaged `.taco` file.
 
 ## Translations and other adaptations
 
